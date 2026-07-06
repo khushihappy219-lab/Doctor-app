@@ -1,0 +1,13 @@
+.rigipage{
+    width: 80%;
+    height: 100vh;
+    
+    margin-left: 95%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
+
+.loginpage{
+    width: 50%;
+    height: 100vh;
+}

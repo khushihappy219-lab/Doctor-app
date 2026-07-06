@@ -1,0 +1,19 @@
+{
+  "Appointment": [
+    {
+      "name": "Khushi Malviya",
+      "age": "6",
+      "city": "Neelbad",
+      "email": "khushihappy219@gmail.com",
+      "id": "1MvT4HvQ8nc"
+    },
+    {
+      "name": "Sid",
+      "age": "26",
+      "city": "Bhopal",
+      "email": "khushihappy219@gmail.com",
+      "id": "slm7KHCoVFQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
